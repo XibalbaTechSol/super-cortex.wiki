@@ -4,11 +4,12 @@
 
 ### Concepts
 
+- [Contradiction Worker and Proposal Lifecycle](contradiction-worker.md)
 - [Embedding Worker](embedding-worker.md)
 - [Generic Ingestion](generic-ingestion.md)
 - [Graph Store](graph-store.md)
 - [Hash Chain and Merkle Roots](hash-chain-and-merkle-roots.md)
-- [Hybrid Extraction And Retrieval](hybrid-extraction-and-retrieval.md)
+- [Hybrid Extraction and Retrieval](hybrid-extraction-and-retrieval.md)
 - [Integrity and Merkle Evidence](integrity-and-merkle-evidence.md)
 - [Lifecycle and Forgetting](lifecycle-and-forgetting.md)
 - [MCP Tool Surface](mcp-tool-surface.md)

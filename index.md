@@ -38,6 +38,7 @@ flowchart LR
 - [Lifecycle and Forgetting](lifecycle-and-forgetting.md) — memory states, contradiction, supersession, and forgetting
 - [PARA Classification](para-classification.md) — reviewable PARA proposals and stale-source safety
 - [Embedding Worker](embedding-worker.md) — bounded, hash-protected vector backfill
+- [Contradiction Worker and Proposal Lifecycle](contradiction-worker.md) — bounded contradiction detection and reviewable proposal acceptance
 
 ### Entities
 - [Sessions and Exchanges](sessions-and-exchanges.md) — session turn structure and Merkle chaining

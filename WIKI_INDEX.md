@@ -4,7 +4,7 @@
 > now — see the schema's "no aspirational content" rule. This is a focused core set covering
 > Cortex's actual architecture, not an exhaustive catalog — contributions adding more pages are
 > welcome.
-> Last updated: 2026-08-13 | Total pages: 18 (10 concepts, 5 architecture, 3 entities, 1 query)
+> Last updated: 2026-08-29 | Total pages: 21 (12 concepts, 5 architecture, 3 entities, 1 query)
 
 ## Acronym glossary
 - [MCP](mcp-tool-surface.md) — Model Context Protocol
@@ -22,6 +22,7 @@
 - [PARA Classification](para-classification.md) — reviewable Projects/Areas/Resources/Archives proposals with stale-source protection
 - [Integrity and Merkle Evidence](integrity-and-merkle-evidence.md) — local roots, hash chains, and evidence boundaries
 - [Embedding Worker](embedding-worker.md) — bounded, hash-protected vector backfill with strict validation
+- [Contradiction Worker and Proposal Lifecycle](contradiction-worker.md) — bounded contradiction detection and reviewable proposal acceptance
 - [Hybrid Extraction and Retrieval](hybrid-extraction-and-retrieval.md) — Hermes extraction validation, four-channel retrieval traces, and canonical-left projection reconciliation
 
 ## Entities
