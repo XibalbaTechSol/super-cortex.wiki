@@ -29,6 +29,7 @@ flowchart LR
 ## Table of contents
 
 ### Concepts
+- [DecisionTrace and Jev Advisory Correlation](decision-trace-and-jev.md) — observable event correlation and advisory Jev probabilities without causal claims
 - [Graph Store](graph-store.md) — the canonical SQLite store and its object model
 - [Hash Chain and Merkle Roots](hash-chain-and-merkle-roots.md) — the per-memory event chain and session exchange Merkle root
 - [MCP Tool Surface](mcp-tool-surface.md) — the ~40+ MCP tools and two transports
@@ -37,6 +38,9 @@ flowchart LR
 - [Redaction](redaction.md) — shared secret-scrubbing logic
 - [Lifecycle and Forgetting](lifecycle-and-forgetting.md) — memory states, contradiction, supersession, and forgetting
 - [PARA Classification](para-classification.md) — reviewable PARA proposals and stale-source safety
+- [DecisionTrace and Jev Advisory Correlation](decision-trace-and-jev.md) — observable event correlation and bounded advisory probabilities
+- [Provider Telemetry](provider-telemetry.md) — bounded provider usage and latency metadata
+- [Runtime Adapter Research](runtime-adapter-research.md) — supported harness adapter limits and comparison
 - [Embedding Worker](embedding-worker.md) — bounded, hash-protected vector backfill
 - [Contradiction Worker and Proposal Lifecycle](contradiction-worker.md) — bounded contradiction detection and reviewable proposal acceptance
 

@@ -5,6 +5,7 @@
 ### Concepts
 
 - [Contradiction Worker and Proposal Lifecycle](contradiction-worker.md)
+- [DecisionTrace and Jev Advisory Correlation](decision-trace-and-jev.md)
 - [Embedding Worker](embedding-worker.md)
 - [Generic Ingestion](generic-ingestion.md)
 - [Graph Store](graph-store.md)
@@ -14,7 +15,9 @@
 - [Lifecycle and Forgetting](lifecycle-and-forgetting.md)
 - [MCP Tool Surface](mcp-tool-surface.md)
 - [PARA Classification Worker](para-classification.md)
+- [Provider Telemetry Adapters](provider-telemetry.md)
 - [Redaction](redaction.md)
+- [Runtime Adapter Research and Telemetry Contract](runtime-adapter-research.md)
 - [Runtime Adapters](runtime-adapters.md)
 
 ### Entities
