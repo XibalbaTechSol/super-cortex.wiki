@@ -14,6 +14,8 @@ canonical SQLite store), then [Hash Chain and Merkle Roots](hash-chain-and-merkl
 actually talks to the store), then [Generic Ingestion](generic-ingestion.md) (how any
 harness — local or cloud-hosted — can use it, not just the three officially-adapted runtimes).
 
+**New:** [Session Extraction](session-extraction.md): let the agent you already run write your memories on its own model, so extraction costs nothing extra.
+
 Hosted in production on Render at [`https://cortex-managed-pilot.onrender.com`](https://cortex-managed-pilot.onrender.com).
 
 ## System at a glance

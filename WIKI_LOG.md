@@ -1,5 +1,12 @@
 # Xibalba Cortex Wiki — Log
 
+## [2026-11-18] feat | Session extraction: bring your own model
+
+- New page [Session Extraction](session-extraction.md): `memory_extraction_claim`/`_submit`/`_release`,
+  `super-cortex extract run --with "<agent command>"`, and the engine's `/extraction` endpoints.
+- Note: `docs/wiki/` and `sync-wiki.yml` were removed from the repository in #138, so this page was
+  written directly in the GitHub Wiki.
+
 ## [2026-11-16] remove | Kernel-bridge testbed retired with the Phase I kernel
 
 - `IntegrityKernel`/`IntegrityAccount` were archived in integrity-core (tag `kernel-phase1-archive`), so the

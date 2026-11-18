@@ -19,6 +19,7 @@
 - [Redaction](redaction.md)
 - [Runtime Adapter Research and Telemetry Contract](runtime-adapter-research.md)
 - [Runtime Adapters](runtime-adapters.md)
+- [Session Extraction (Bring Your Own Model)](session-extraction.md)
 
 ### Entities
 

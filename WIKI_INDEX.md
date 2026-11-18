@@ -4,7 +4,7 @@
 > now — see the schema's "no aspirational content" rule. This is a focused core set covering
 > Cortex's actual architecture, not an exhaustive catalog — contributions adding more pages are
 > welcome.
-> Last updated: 2026-10-04 | Total pages: 24 (15 concepts, 5 architecture, 3 entities, 1 query)
+> Last updated: 2026-11-18 | Total pages: 25 (16 concepts, 5 architecture, 3 entities, 1 query)
 
 ## Acronym glossary
 - [MCP](mcp-tool-surface.md) — Model Context Protocol
@@ -12,6 +12,7 @@
 - [WAL](store-schema-overview.md) — SQLite Write-Ahead Logging journal mode
 
 ## Concepts
+- [Session Extraction (Bring Your Own Model)](session-extraction.md) — agent sessions extract memories on their own model through claim/submit; the engine keeps only quote-grounded memories
 - [DecisionTrace and Jev Advisory Correlation](decision-trace-and-jev.md) — redacted observable event correlation, advisory probabilities, local verification, and explicit non-causality boundary
 - [Graph Store](graph-store.md) — `GraphStore`: the SQLite (WAL + FTS5 + sqlite-vec) canonical store and its object model
 - [Hash Chain and Merkle Roots](hash-chain-and-merkle-roots.md) — the per-memory event hash chain and the session exchange Merkle-style root; local tamper evidence, not a blockchain
